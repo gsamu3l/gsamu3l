@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hey, I’m Samuel Giwa 👋
 
-<!--
-**gsamu3l/gsamu3l** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Cloud Support Engineer II at Strategy** · Warsaw, Poland · [LinkedIn](https://www.linkedin.com/in/samuel-giwa1/)
 
-Here are some ideas to get you started:
+I’m the engineer who wants to know why something broke at 2 AM and how we can all sleep through the next night.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+In more than seven years in tech, I’ve gone from helping people sign in to enterprise applications to keeping the cloud platforms behind them running. I help organizations restore services, plan upgrades and automate the checks that keep projects moving.
+
+## Two cloud reliability projects
+
+I’ve been exploring two questions that come up when running services in production.
+
+- **Downtime budget** — If a service has already been down for 12 minutes, how much time is left before we miss a 99.9% monthly availability target?
+- **Kubernetes rollout planner** — How many extra pods should we plan for during a rolling update, and how many replicas should stay available?
+
+## What I work with
+
+| Area | Tools and platforms |
+| --- | --- |
+| Cloud | `AWS` `Azure` `GCP` `STACKIT` |
+| Infrastructure and delivery | `Kubernetes` `Linux` `Terraform` `Helm` `Jenkins` |
+| Observability | `Grafana` `Prometheus` `OpenSearch` |
+| Identity | `Microsoft Entra ID` `SSO` `OAuth 2.0` `SAML` `OpenID Connect` |
+
+What’s one task you automated that made life easier for people in your organization? [Tell me on LinkedIn](https://www.linkedin.com/in/samuel-giwa1/).
