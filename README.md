@@ -1,6 +1,6 @@
-![Samuel Giwa — Cloud Engineer at Strategy in Warsaw, Poland](./assets/samuel-giwa.png)
+![Samuel Giwa — Senior Cloud Engineer II at Strategy in Warsaw, Poland](./assets/samuel-giwa.png)
 
-**Cloud Engineer at Strategy** · DevOps & Reliability · [Connect on LinkedIn](https://www.linkedin.com/in/samuel-giwa1/)
+**Senior Cloud Engineer II at Strategy** · DevOps & Reliability · [Connect on LinkedIn](https://www.linkedin.com/in/samuel-giwa1/)
 
 I’m the engineer who wants to know why something broke at 2 AM and how we can all sleep through the next night.
 
