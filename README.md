@@ -8,6 +8,8 @@ I started out helping people sign in to enterprise apps. Now I build and run the
 
 I build **Python tools** that help organizations plan Kubernetes rollouts and spot storage issues early. At Strategy, I deliver patches, coordinate upgrades and automate health checks so clients spend less time verifying deployments. When something breaks, I help restore service and turn what we learned into a runbook.
 
+I use **Jira** to track fixes from bug report to rollout and **GitHub Copilot** to help write Python scripts and tests.
+
 ## 🛠️ What I work with
 
 ![AWS, Azure, Google Cloud, Kubernetes, Terraform, Linux, Jenkins, Grafana and Prometheus](https://skillicons.dev/icons?i=aws,azure,gcp,kubernetes,terraform,linux,jenkins,grafana,prometheus&perline=9)
