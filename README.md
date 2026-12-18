@@ -4,7 +4,9 @@
 
 I’m the engineer who wants to know why something broke at 2 AM and how we can all sleep through the next night.
 
-In more than seven years in tech, I’ve gone from helping people sign in to enterprise applications to keeping the cloud infrastructure behind them running. I help organizations restore services, plan upgrades and automate the checks that keep projects moving.
+I started out helping people sign in to enterprise apps. Now I build and run the cloud infrastructure behind them. My favorite part of 7+ years in tech? Turning “we do this every release” into a script.
+
+I build **Python tools** that help organizations plan Kubernetes rollouts and spot storage issues early. At Strategy, I deliver patches, coordinate upgrades and automate health checks so clients spend less time verifying deployments. When something breaks, I help restore service and turn what we learned into a runbook.
 
 ## 🛠️ What I work with
 
